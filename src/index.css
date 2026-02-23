@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 85 25% 95%;
+    --foreground: 120 30% 12%;
+
+    --card: 80 20% 97%;
+    --card-foreground: 120 30% 12%;
+
+    --popover: 80 20% 97%;
+    --popover-foreground: 120 30% 12%;
+
+    --primary: 100 55% 28%;
+    --primary-foreground: 60 30% 96%;
+
+    --secondary: 35 50% 55%;
+    --secondary-foreground: 30 60% 10%;
+
+    --muted: 80 15% 90%;
+    --muted-foreground: 100 10% 40%;
+
+    --accent: 45 85% 55%;
+    --accent-foreground: 35 60% 12%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 90 15% 82%;
+    --input: 90 15% 82%;
+    --ring: 100 55% 28%;
+
+    --radius: 1rem;
+
+    --earth: 25 40% 35%;
+    --earth-foreground: 30 20% 95%;
+    --leaf: 130 50% 40%;
+    --leaf-foreground: 130 20% 96%;
+    --sky: 200 60% 55%;
+    --sky-foreground: 200 20% 96%;
+    --sun: 45 90% 58%;
+    --sun-foreground: 40 60% 12%;
+    --water: 195 70% 45%;
+    --water-foreground: 195 20% 96%;
+    --soil: 20 35% 30%;
+    --soil-foreground: 20 20% 95%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 15% 8%;
+    --foreground: 80 20% 92%;
+    --card: 120 15% 12%;
+    --card-foreground: 80 20% 92%;
+    --popover: 120 15% 12%;
+    --popover-foreground: 80 20% 92%;
+    --primary: 100 50% 40%;
+    --primary-foreground: 60 30% 96%;
+    --secondary: 35 40% 40%;
+    --secondary-foreground: 30 20% 95%;
+    --muted: 120 10% 18%;
+    --muted-foreground: 80 10% 60%;
+    --accent: 45 80% 50%;
+    --accent-foreground: 35 60% 12%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 120 10% 20%;
+    --input: 120 10% 20%;
+    --ring: 100 50% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-nunito;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-leaf;
+  }
+}
